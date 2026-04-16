@@ -1,0 +1,13 @@
+{
+    "name": "anas-tour-site",
+    "version": "1.0.0",
+    "description": "Local server for Anas Tour site to accept ratings",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "express": "^4.18.2"
+    }
+}

@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Anas Tour</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#" aria-label="Anas Tour">
+        <span class="brand-text" aria-hidden="true">
+          Anas T<span class="tripster-o" title="Tripster">
+            <svg viewBox="0 0 120 120" role="img" aria-label="Tripster logo">
+              <circle cx="60" cy="60" r="58" fill="#f3f5f9" />
+              <circle cx="60" cy="60" r="46" fill="#ffffff" />
+              <path d="M60 20l18 44-18 36-18-36z" fill="#e11d2e" />
+              <path d="M60 24l-18 44 18 36 18-36z" fill="#111111" />
+            </svg>
+          </span>ur
+        </span>
+        <span class="sr-only">Anas Tour</span>
+      </a>
+
+      <nav class="nav">
+        <a class="nav-link" href="#destinations" data-i18n="navDestinations">Направления</a>
+        <a class="nav-link" href="#services" data-i18n="navServices">Сервисы</a>
+        <a class="nav-link" href="#tours" data-i18n="navTours">Туры</a>
+        <a class="nav-link" href="#prices" data-i18n="navPrices">Цены</a>
+        <a class="nav-link" href="#sponsors" data-i18n="navSponsors">Спонсоры</a>
+        <a class="nav-link" href="#contacts" data-i18n="navContacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang" data-lang>
+          <button class="lang__btn" type="button" data-lang-toggle aria-expanded="false">
+            <span class="lang__label" data-lang-label>RUS</span>
+            <span class="lang__chev" aria-hidden="true">
+              <svg viewBox="0 0 20 20">
+                <path d="M5 7l5 6 5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </span>
+          </button>
+          <div class="lang__menu" data-lang-menu role="menu" aria-label="Выбор языка">
+            <button class="lang__item" type="button" data-lang-value="eng" role="menuitem">ENG</button>
+            <button class="lang__item" type="button" data-lang-value="rus" role="menuitem">RUS</button>
+            <button class="lang__item" type="button" data-lang-value="uzb" role="menuitem">UZB</button>
+          </div>
+        </div>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">
+          <span class="theme-toggle__icon" aria-hidden="true"></span>
+          <span class="theme-toggle__label" data-i18n="themeLabel">Тема</span>
+        </button>
+        <a class="btn btn--primary btn--sm" href="#contacts" data-i18n="ctaRequest">Запросить тур</a>
+      </div>
+    </div>
+    <div class="header-glow" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="pill reveal" data-reveal data-i18n="heroPill">Премиальные туры • Консалтинг • Поддержка 24/7</p>
+          <h1 class="hero-title reveal" data-reveal>
+            <span data-i18n="heroTitle">Путешествия, которые</span>
+            <span class="hero-title__accent" data-i18n="heroAccent">чувствуются</span>
+          </h1>
+          <p class="hero-subtitle reveal" data-reveal data-i18n="heroSubtitle">
+            Подбираем направления под ваш стиль: от семейного all inclusive до авторских маршрутов.
+            Красиво, быстро и без лишней суеты.
+          </p>
+          <div class="hero-cta reveal" data-reveal>
+            <a class="btn btn--primary" href="#tours" data-i18n="heroPrimary">Смотреть туры</a>
+            <a class="btn btn--ghost" href="#services" data-i18n="heroSecondary">Что мы делаем</a>
+          </div>
+
+          <div class="stats reveal" data-reveal>
+            <div class="stat">
+              <div class="stat__value" data-count-to="1200">0</div>
+              <div class="stat__label">довольных клиентов</div>
+            </div>
+            <div class="stat">
+              <div class="stat__value" data-count-to="35">0</div>
+              <div class="stat__label">направлений</div>
+            </div>
+            <div class="stat">
+              <div class="stat__value" data-count-to="24">0</div>
+              <div class="stat__label">поддержка</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" data-reveal>
+          <div class="orb orb--1" aria-hidden="true"></div>
+          <div class="orb orb--2" aria-hidden="true"></div>
+          <div class="orb orb--3" aria-hidden="true"></div>
+
+          <div class="hero-cards" data-parallax>
+            <article class="card card--large">
+              <div class="card__bg" aria-hidden="true">
+                <img
+                  src="https://cdn.britannica.com/15/189715-050-4310222B/Dubai-United-Arab-Emirates-Burj-Khalifa-top.jpg"
+                  alt="Dubai" />
+              </div>
+              <div class="card__content">
+                <div class="card__top">
+                  <span class="badge">Топ выбор</span>
+                  <span class="chip">2026</span>
+                </div>
+                <h3 class="card__title">Дубай</h3>
+                <p class="card__desc">Ритм мегаполиса, море и безупречный сервис.</p>
+                <div class="card__meta">
+                  <span class="meta">Перелёт</span>
+                  <span class="dot" aria-hidden="true"></span>
+                  <span class="meta">Трансфер</span>
+                  <span class="dot" aria-hidden="true"></span>
+                  <span class="meta">Отели 4–5★</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__bg" aria-hidden="true">
+                <img src="https://images.unsplash.com/photo-1539768942893-daf53e448371?auto=format&fit=crop&w=800&q=60"
+                  alt="Egypt" />
+              </div>
+              <div class="card__content">
+                <div class="card__top">
+                  <span class="badge badge--soft">Семьям</span>
+                </div>
+                <h3 class="card__title">Египет</h3>
+                <p class="card__desc">Красное море, рифы и all inclusive для отдыха.</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__bg" aria-hidden="true">
+                <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=800&q=60"
+                  alt="Turkey" />
+              </div>
+              <div class="card__content">
+                <div class="card__top">
+                  <span class="badge badge--soft">Хит</span>
+                </div>
+                <h3 class="card__title">Турция</h3>
+                <p class="card__desc">Анталья и Ривьера: природа, шопинг, экскурсии.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+      <div class="hero-noise" aria-hidden="true"></div>
+    </section>
+
+    <section id="destinations" class="section">
+      <div class="container">
+        <div class="section-head reveal" data-reveal>
+          <h2 class="section-title" data-i18n="destTitle">Популярные направления</h2>
+          <p class="section-subtitle" data-i18n="destSubtitle">Карточки с живой анимацией и аккуратными микродеталями.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <a class="tile reveal" data-reveal href="#contacts" aria-label="Дубай">
+            <div class="tile__bg tile__bg--dubai" aria-hidden="true"></div>
+            <div class="tile__content">
+              <div class="tile__top">
+                <span class="tile__title">Дубай</span>
+                <span class="tile__pill">B.A.A.</span>
+              </div>
+              <div class="tile__bottom">
+                <span class="tile__meta">город будущего</span>
+                <span class="tile__cta">Batafsil</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="tile reveal" data-reveal href="#contacts" aria-label="Египет">
+            <div class="tile__bg tile__bg--egypt" aria-hidden="true"></div>
+            <div class="tile__content">
+              <div class="tile__top">
+                <span class="tile__title">Египет</span>
+                <span class="tile__pill">Sharm</span>
+              </div>
+              <div class="tile__bottom">
+                <span class="tile__meta">море и рифы</span>
+                <span class="tile__cta">Batafsil</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="tile reveal" data-reveal href="#contacts" aria-label="Турция">
+            <div class="tile__bg tile__bg--turkey" aria-hidden="true"></div>
+            <div class="tile__content">
+              <div class="tile__top">
+                <span class="tile__title">Турция</span>
+                <span class="tile__pill">Antalya</span>
+              </div>
+              <div class="tile__bottom">
+                <span class="tile__meta">Ривьера</span>
+                <span class="tile__cta">Batafsil</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section section--alt">
+      <div class="container">
+        <div class="section-head reveal" data-reveal>
+          <h2 class="section-title" data-i18n="servicesTitle">Сервисы</h2>
+          <p class="section-subtitle" data-i18n="servicesSubtitle">Пакуем путешествие целиком: от идеи до посадочного
+            талона.</p>
+        </div>
+
+        <div class="grid grid--4">
+          <article class="feature reveal" data-reveal>
+            <div class="icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2l7 6v14H5V8l7-6z" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linejoin="round" />
+                <path d="M9 22v-7h6v7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="feature__title">Подбор отеля</h3>
+            <p class="feature__text">Сверяем ожидания и бюджет, предлагаем несколько сценариев.</p>
+          </article>
+
+          <article class="feature reveal" data-reveal>
+            <div class="icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 11l18-7-7 18-2-8-7-3z" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linejoin="round" />
+                <path d="M12 14l9-10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="feature__title">Билеты и перелёт</h3>
+            <p class="feature__text">Оптимизируем маршрут и время, подбираем удобные стыковки.</p>
+          </article>
+
+          <article class="feature reveal" data-reveal>
+            <div class="icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 7h12v14H6V7z" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M8 3h8v4H8V3z" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M9 11h6M9 15h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="feature__title">Страховка</h3>
+            <p class="feature__text">Включаем нужные опции: спорт, COVID, расширенная медицина.</p>
+          </article>
+
+          <article class="feature reveal" data-reveal>
+            <div class="icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 6h16v12H4V6z" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M7 9h10M7 12h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                <path d="M16.5 13.5l1.5 1.5 3-3" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="feature__title">Визы и документы</h3>
+            <p class="feature__text">Список документов, сроки и сопровождение до результата.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tours" class="section">
+      <div class="container">
+        <div class="section-head reveal" data-reveal>
+          <h2 class="section-title" data-i18n="toursTitle">Идеи туров</h2>
+          <p class="section-subtitle" data-i18n="toursSubtitle">Коротко, по делу.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="post reveal" data-reveal>
+            <div class="post__media" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1548786811-ff0d6e0ba92c?auto=format&fit=crop&w=1200&q=60"
+                alt="Египет, Шарм-эль-Шейх" />
+            </div>
+            <div class="post__body">
+              <div class="post__meta">
+                <span class="tag">18 фев</span>
+                <span class="tag tag--soft">Misrga sayohat</span>
+              </div>
+              <h3 class="post__title">Шарм-эль-Шейх для семьи</h3>
+              <p class="post__text">
+                Море, рифы и активный отдых: дайвинг, сафари, парки и пляжи — идеальный баланс.
+              </p>
+              <a class="post__link" href="#contacts">Хочу такой тур</a>
+            </div>
+          </article>
+
+          <article class="post reveal" data-reveal>
+            <div class="post__media" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1599058918149-6f0898ffb956?auto=format&fit=crop&w=1200&q=60"
+                alt="Турция, Анталья" />
+            </div>
+            <div class="post__body">
+              <div class="post__meta">
+                <span class="tag">18 фев</span>
+                <span class="tag tag--soft">Turkiya</span>
+              </div>
+              <h3 class="post__title">Анталья: Ривьера и экскурсии</h3>
+              <p class="post__text">
+                Старый город, символы Антальи и водопад — плюс время на шопинг и отдых у моря.
+              </p>
+              <a class="post__link" href="#contacts">Подобрать даты</a>
+            </div>
+          </article>
+
+          <article class="post reveal" data-reveal>
+            <div class="post__media" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=1200&q=60"
+                alt="ОАЭ, Дубай" />
+            </div>
+            <div class="post__body">
+              <div class="post__meta">
+                <span class="tag">13 фев</span>
+                <span class="tag tag--soft">Dubay</span>
+              </div>
+              <h3 class="post__title">Дубай: город будущего</h3>
+              <p class="post__text">
+                Панорамы, рестораны и пляжи — маршрут, который легко подстроить под стиль отдыха.
+              </p>
+              <a class="post__link" href="#contacts">Рассчитать стоимость</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="prices" class="section">
+      <div class="container">
+        <div class="section-head reveal" data-reveal>
+          <h2 class="section-title" data-i18n="pricesTitle">Google Tours & Hotels</h2>
+          <p class="section-subtitle" data-i18n="pricesSubtitle">Ориентиры по цене и готовые пакеты под ваш бюджет.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="price-card reveal" data-reveal>
+            <div class="price-card__head">
+              <span class="price-card__tag" data-i18n="priceTag1">Городские туры</span>
+              <span class="price-card__badge">от $129</span>
+            </div>
+            <h3 class="price-card__title" data-i18n="priceTitle1">Экскурсии и впечатления</h3>
+            <p class="price-card__text" data-i18n="priceText1">Маршруты с гидом, билеты и трансферы.</p>
+            <a class="price-card__link" href="https://experience.tripster.ru/" target="_blank" rel="noreferrer"
+              data-i18n="priceLink1">Смотреть на Tripster</a>
+          </article>
+
+          <article class="price-card reveal" data-reveal>
+            <div class="price-card__head">
+              <span class="price-card__tag" data-i18n="priceTag2">Отели 4–5★</span>
+              <span class="price-card__badge">от $390</span>
+            </div>
+            <h3 class="price-card__title" data-i18n="priceTitle2">Премиальные отели</h3>
+            <p class="price-card__text" data-i18n="priceText2">Подбор по рейтингу, питанию и сервису.</p>
+            <a class="price-card__link" href="#contacts" data-i18n="priceLink2">Получить подбор</a>
+          </article>
+
+          <article class="price-card reveal" data-reveal>
+            <div class="price-card__head">
+              <span class="price-card__tag" data-i18n="priceTag3">All inclusive</span>
+              <span class="price-card__badge">от $560</span>
+            </div>
+            <h3 class="price-card__title" data-i18n="priceTitle3">Пакеты отдыха</h3>
+            <p class="price-card__text" data-i18n="priceText3">Перелёт, отель, трансфер и поддержка.</p>
+            <a class="price-card__link" href="#contacts" data-i18n="priceLink3">Рассчитать стоимость</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sponsors" class="section section--alt">
+      <div class="container">
+        <div class="section-head reveal" data-reveal>
+          <h2 class="section-title" data-i18n="sponsorsTitle">Доска спонсоров</h2>
+          <p class="section-subtitle" data-i18n="sponsorsSubtitle">Партнёрства, которые усиливают сервис и выбор.</p>
+        </div>
+
+        <div class="sponsors reveal" data-reveal>
+          <div class="sponsors__track" data-sponsors-track>
+            <a class="sponsor" href="https://tripster.ru/" target="_blank" rel="noreferrer">
+              <span class="sponsor__logo sponsor__logo--tripster" aria-hidden="true"></span>
+              <span class="sponsor__name">tripster</span>
+            </a>
+            <a class="sponsor" href="#" aria-label="Prestige Travel">
+              <span class="sponsor__logo sponsor__logo--prestige" aria-hidden="true"></span>
+              <span class="sponsor__name">prestige travel</span>
+            </a>
+            <a class="sponsor" href="#" aria-label="Kazunion">
+              <span class="sponsor__logo sponsor__logo--kazunion" aria-hidden="true"></span>
+              <span class="sponsor__name">kazunion</span>
+            </a>
+            <a class="sponsor" href="#" aria-label="Easy Booking">
+              <span class="sponsor__logo sponsor__logo--easy" aria-hidden="true"></span>
+              <span class="sponsor__name">easy booking</span>
+            </a>
+            <a class="sponsor" href="#" aria-label="Centrum Holiday">
+              <span class="sponsor__logo sponsor__logo--centrum" aria-hidden="true"></span>
+              <span class="sponsor__name">centrum holiday</span>
+            </a>
+            <a class="sponsor" href="https://www.ratehawk.com/" target="_blank" rel="noreferrer">
+              <span class="sponsor__logo sponsor__logo--ratehawk" aria-hidden="true"></span>
+              <span class="sponsor__name">rate hawk</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section">
+      <div class="container">
+        <div class="section-head reveal" data-reveal>
+          <h2 class="section-title" data-i18n="reviewsTitle">Mijozlar Fikrlari</h2>
+          <p class="section-subtitle" data-i18n="reviewsSubtitle">Haqiqiy taassurotlar — xizmatimizning eng yaxshi
+            ko‘rsatkichi.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="review reveal" data-reveal>
+            <div class="review__stars" aria-label="5 из 5">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review__text">“ANAS TOUR orqali Istanbulga safarim juda a'lo darajada o‘tdi!”</p>
+            <div class="review__author">Azizbek</div>
+          </article>
+
+          <article class="review reveal" data-reveal>
+            <div class="review__stars" aria-label="5 из 5">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review__text">“Xizmat sifati va qulay narxlar uchun rahmat.”</p>
+            <div class="review__author">Nilufar</div>
+          </article>
+
+          <article class="review reveal" data-reveal>
+            <div class="review__stars" aria-label="5 из 5">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review__text">“Tezkor javob, aniq takliflar va to‘liq hamrohlik — tavsiya qilaman.”</p>
+            <div class="review__author">Dilorom</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="registration" class="section section--alt">
+      <div class="container">
+        <div class="section-head reveal" data-reveal>
+          <h2 class="section-title" data-i18n="regTitle">Регистрация и отзыв</h2>
+          <p class="section-subtitle" data-i18n="regSubtitle">Оставьте заявку или поделитесь впечатлениями — мы ответим
+            быстро.</p>
+        </div>
+        <div class="grid grid--2">
+          <form class="form form--wide reveal" data-reveal data-form-register>
+            <div class="form__head">
+              <h3 class="form__title" data-i18n="regFormTitle">Регистрация</h3>
+              <p class="form__subtitle" data-i18n="regFormSubtitle">Заполним данные и подготовим персональный подбор.
+              </p>
+            </div>
+            <label class="field">
+              <span class="field__label" data-i18n="regName">Имя</span>
+              <input class="field__input" name="name" autocomplete="name" required />
+            </label>
+            <label class="field">
+              <span class="field__label" data-i18n="regPhone">Телефон</span>
+              <input class="field__input" name="phone" inputmode="tel" autocomplete="tel" required />
+            </label>
+            <label class="field">
+              <span class="field__label" data-i18n="regEmail">Email</span>
+              <input class="field__input" name="email" type="email" autocomplete="email" required />
+            </label>
+            <button class="btn btn--primary btn--block" type="submit" data-i18n="regSubmit">Отправить заявку</button>
+            <div class="form__status" data-form-status aria-live="polite"></div>
+          </form>
+
+          <form class="form form--wide reveal" data-reveal data-form-review>
+            <div class="form__head">
+              <h3 class="form__title" data-i18n="reviewFormTitle">Отзыв</h3>
+              <p class="form__subtitle" data-i18n="reviewFormSubtitle">Ваш отзыв помогает другим выбрать лучшее
+                путешествие.</p>
+            </div>
+            <label class="field">
+              <span class="field__label" data-i18n="reviewName">Имя</span>
+              <input class="field__input" name="name" autocomplete="name" required />
+            </label>
+            <label class="field">
+              <span class="field__label" data-i18n="reviewRating">Оценка</span>
+              <select class="field__input" name="rating" required>
+                <option value="5">★★★★★</option>
+                <option value="4">★★★★☆</option>
+                <option value="3">★★★☆☆</option>
+              </select>
+            </label>
+            <label class="field">
+              <span class="field__label" data-i18n="reviewText">Отзыв</span>
+              <textarea class="field__input" name="message" rows="4" required></textarea>
+            </label>
+            <button class="btn btn--ghost btn--block" type="submit" data-i18n="reviewSubmit">Отправить отзыв</button>
+            <div class="form__status" data-form-status aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="section">
+      <div class="container">
+        <div class="cta reveal" data-reveal>
+          <div class="cta__copy">
+            <h2 class="cta__title" data-i18n="contactsTitle">Соберём ваш тур</h2>
+            <p class="cta__text" data-i18n="contactsSubtitle">
+              Оставьте контакты — уточним детали и предложим 2–3 варианта под ваш бюджет.
+            </p>
+            <div class="cta__contacts">
+              <a class="cta__link" href="tel:+998880408070">+998 88 040 80 70</a>
+              <a class="cta__link" href="mailto:anas.tourism@mail.ru">anas.tourism@mail.ru</a>
+            </div>
+            <dl class="info">
+              <div class="info__row">
+                <dt class="info__k" data-i18n="legalTitle">Юридик манзил</dt>
+                <dd class="info__v" data-i18n="legalAddress">Кукон шахар Мавороуннахр кучаси 35</dd>
+              </div>
+              <div class="info__row">
+                <dt class="info__k" data-i18n="officeTitle">Сотув офис манзил</dt>
+                <dd class="info__v" data-i18n="officeAddress">Кукон шахар Озодлик хиёбони 2 б Уй</dd>
+              </div>
+            </dl>
+          </div>
+
+          <form class="form" action="#" method="post">
+            <label class="field">
+              <span class="field__label" data-i18n="formName">Имя</span>
+              <input class="field__input" name="name" autocomplete="name" required />
+            </label>
+            <label class="field">
+              <span class="field__label" data-i18n="formPhone">Телефон</span>
+              <input class="field__input" name="phone" inputmode="tel" autocomplete="tel" required />
+            </label>
+            <label class="field">
+              <span class="field__label" data-i18n="formWhere">Куда хотите?</span>
+              <select class="field__input" name="where" data-where-select required>
+                <option value="" selected disabled data-i18n="formWhereSelectPlaceholder">Выберите страну</option>
+                <option value="UAE" data-i18n="countryUAE">ОАЭ / Дубай</option>
+                <option value="Egypt" data-i18n="countryEgypt">Египет</option>
+                <option value="Turkey" data-i18n="countryTurkey">Турция</option>
+                <option value="Saudi" data-i18n="countrySaudi">Саудовская Аравия</option>
+                <option value="Thailand" data-i18n="countryThailand">Таиланд</option>
+                <option value="Maldives" data-i18n="countryMaldives">Мальдивы</option>
+                <option value="Indonesia" data-i18n="countryIndonesia">Индонезия (Бали)</option>
+                <option value="Georgia" data-i18n="countryGeorgia">Грузия</option>
+                <option value="Azerbaijan" data-i18n="countryAzerbaijan">Азербайджан</option>
+              </select>
+            </label>
+            <button class="btn btn--primary btn--block" type="submit" data-i18n="formSubmit">Отправить</button>
+            <p class="form__hint" data-i18n="formHint">Нажимая «Отправить», вы соглашаетесь на обработку данных.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-brand__name" aria-hidden="true">Anas T<span class="tripster-o tripster-o--sm"
+            title="Tripster">
+            <svg viewBox="0 0 120 120" role="img" aria-label="Tripster logo">
+              <circle cx="60" cy="60" r="58" fill="#f3f5f9" />
+              <circle cx="60" cy="60" r="46" fill="#ffffff" />
+              <path d="M60 20l18 44-18 36-18-36z" fill="#e11d2e" />
+              <path d="M60 24l-18 44 18 36 18-36z" fill="#111111" />
+            </svg>
+          </span>ur</span>
+        <span class="sr-only">Anas Tour</span>
+        <span class="footer-brand__meta" data-i18n="footerMeta">Туристические решения с аккуратным сервисом</span>
+      </div>
+      <div class="footer-links">
+        <a href="#destinations" data-i18n="footerDestinations">Направления</a>
+        <a href="#services" data-i18n="footerServices">Сервисы</a>
+        <a href="#sponsors" data-i18n="footerSponsors">Спонсоры</a>
+      </div>
+      <div class="footer-copy">
+        © <span data-year></span> <span aria-hidden="true">Anas T<span class="tripster-o tripster-o--sm"
+            title="Tripster">
+            <svg viewBox="0 0 120 120" role="img" aria-label="Tripster logo">
+              <circle cx="60" cy="60" r="58" fill="#f3f5f9" />
+              <circle cx="60" cy="60" r="46" fill="#ffffff" />
+              <path d="M60 20l18 44-18 36-18-36z" fill="#e11d2e" />
+              <path d="M60 24l-18 44 18 36 18-36z" fill="#111111" />
+            </svg>
+          </span>ur</span><span class="sr-only">Anas Tour</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/script.js"></script>
+  <!-- Rating modal -->
+  <div id="rating-modal" class="modal" aria-hidden="true">
+    <div class="modal__overlay" data-modal-overlay></div>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="rating-title">
+      <button class="modal__close" type="button" data-modal-close aria-label="Close">×</button>
+      <h3 id="rating-title">Оцените наш сервис</h3>
+      <p class="modal__desc">Ваш отзыв помогает нам становиться лучше. Выберите оценку и при желании оставьте
+        комментарий.</p>
+
+      <div class="rating" data-rating>
+        <button class="rating__star" data-value="1" aria-label="1 star">☆</button>
+        <button class="rating__star" data-value="2" aria-label="2 stars">☆</button>
+        <button class="rating__star" data-value="3" aria-label="3 stars">☆</button>
+        <button class="rating__star" data-value="4" aria-label="4 stars">☆</button>
+        <button class="rating__star" data-value="5" aria-label="5 stars">☆</button>
+      </div>
+
+      <label class="field">
+        <span class="field__label">Комментарий (необязательно)</span>
+        <textarea class="field__input" data-rating-message rows="4" placeholder="Напишите ваш отзыв..."></textarea>
+      </label>
+
+      <div class="modal__actions">
+        <button class="btn btn--ghost" type="button" data-modal-cancel>Отменить</button>
+        <button class="btn btn--primary" type="button" data-modal-submit>Отправить оценку</button>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
